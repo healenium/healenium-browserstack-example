@@ -16,7 +16,7 @@ public class HlmAppiumTests {
 
     private static WebDriver driver;
     public static final String PROXY_URL = "http://localhost:8085";
-    protected String mainPageUrl = "https://elenastepuro.github.io/test_env/index.html";
+    protected String mainPageUrl = "https://healenium.github.io/healenium-test-env/index.html";
 
     @BeforeAll
     static public void setUp() throws MalformedURLException {
